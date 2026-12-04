@@ -9,7 +9,7 @@
   "node": "v22.23.2",
   "pnpm": "pnpm/10.18.3 npm/? node/v22.23.2 win32 x64",
   "lockfileSha256": "8143ab9e25b0be608a302174d6a0f18616a661f2ff39c84309b65fa4041344df",
-  "generatedAt": "2026-12-04T04:00:10.963Z",
+  "generatedAt": "2026-12-04T04:53:41.580Z",
   "pages": 576,
   "indexablePages": 576,
   "searchDocuments": 494,
@@ -3317,8 +3317,8 @@
     },
     {
       "path": "en/stories/modern-container-global-logistics-en/index.html",
-      "bytes": 42144,
-      "sha256": "05995997ea74ea3cbdd340056e372c17f3fc3a8375862d0965da320a98c84705"
+      "bytes": 41989,
+      "sha256": "23b1cef87e97c169004aa00a184e2885bb54b14f4a83c4de0b8ab456a5516311"
     },
     {
       "path": "en/stories/modern-east-asia-empire-en/index.html",
@@ -3392,13 +3392,13 @@
     },
     {
       "path": "en/stories/toyota-production-system-en/index.html",
-      "bytes": 57203,
-      "sha256": "44dc54c0abcf4b56bf2576d53d508f70480e37ba749aa2acf3a049178b7a5f3d"
+      "bytes": 57211,
+      "sha256": "f6a45aac9f6a0febfea162fbb63d9b3624d71fa2943c1b0282e77ed0307d4df6"
     },
     {
       "path": "en/stories/walmart-retail-system-en/index.html",
-      "bytes": 39551,
-      "sha256": "86f4e32bbf110db94171aae3f8a47e67c142b039c52072ddb63f0c03957c9580"
+      "bytes": 39559,
+      "sha256": "ed7cb0e809c106953c27f6e86e02d1b67b913b6283b9ce6d855686d1c3783f2a"
     },
     {
       "path": "en/world/index.html",
@@ -4547,8 +4547,8 @@
     },
     {
       "path": "stories/modern-container-global-logistics-zh/index.html",
-      "bytes": 41154,
-      "sha256": "df5e2969cfab56e973bb2198a512f8dddecc95dbfde2bcc0c839b29502b06397"
+      "bytes": 41015,
+      "sha256": "1021228c2905721d5c01bae2eb23093722757b046857a25ad33216d36f8f3c39"
     },
     {
       "path": "stories/modern-east-asia-empire-zh/index.html",
@@ -4622,18 +4622,18 @@
     },
     {
       "path": "stories/toyota-production-system-zh/index.html",
-      "bytes": 55079,
-      "sha256": "9f4e2d451526e1b6bd7b75547a76da477d35720859d652fc7868bdc082bacb98"
+      "bytes": 55084,
+      "sha256": "e7c8809fd306afd9b2c60dcd906f57d56e7b0fc6ee3a70a602223b282f71212c"
     },
     {
       "path": "stories/walmart-retail-system-zh/index.html",
-      "bytes": 38363,
-      "sha256": "28d8870202baa6725b96b9ff4a7d7923b4f10aa10e77e36eb176d6c03ef117e9"
+      "bytes": 38368,
+      "sha256": "6e8ca5837d15ce459d89a696fb79b7a9862a8faf8f9f26bcd9d8d6265f0dfb23"
     },
     {
       "path": "sw.js",
       "bytes": 2750,
-      "sha256": "62b57bfcbba9808e0f71fc31619985e708c21406fc3786a2d494ff5ecb3519ee"
+      "sha256": "878695ab4334dd1ee5e7d8842a59d6d7c9a6766e1712317268ca61c483e3e9ea"
     },
     {
       "path": "world/index.html",
